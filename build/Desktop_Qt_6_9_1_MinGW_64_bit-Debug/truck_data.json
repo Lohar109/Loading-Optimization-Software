@@ -1,0 +1,53 @@
+{
+    "trucks": [
+        {
+            "height": 1.2000000476837158,
+            "length": 2.200000047683716,
+            "name": "Mini Truck (Tata Ace)",
+            "weight": 950,
+            "width": 1.5
+        },
+        {
+            "height": 1.399999976158142,
+            "length": 2.5,
+            "name": "Pickup Truck",
+            "weight": 1450,
+            "width": 1.600000023841858
+        },
+        {
+            "height": 1.600000023841858,
+            "length": 3,
+            "name": "LCV (Small Truck)",
+            "weight": 2450,
+            "width": 1.7000000476837158
+        },
+        {
+            "height": 2.4000000953674316,
+            "length": 6,
+            "name": "Medium Truck (7 Ton)",
+            "weight": 6750,
+            "width": 2.200000047683716
+        },
+        {
+            "height": 2.5,
+            "length": 7.5,
+            "name": "Heavy Truck (10 Ton)",
+            "weight": 9950,
+            "width": 2.4000000953674316
+        },
+        {
+            "height": 2.5899999141693115,
+            "length": 6.050000190734863,
+            "name": "Container Truck (20 ft)",
+            "weight": 19000,
+            "width": 2.430000066757202
+        },
+        {
+            "height": 2.5299999713897705,
+            "length": 9.75,
+            "name": "Container Truck (32 ft)",
+            "weight": 24000,
+            "width": 2.430000066757202
+        }
+    ]
+}

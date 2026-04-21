@@ -1,0 +1,45 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/about-svgrepo-com.svg</file>
+        <file>icons/bag-svgrepo-com.svg</file>
+        <file>icons/barrel-svgrepo-com.svg</file>
+        <file>icons/boxes-package-svgrepo-com.svg</file>
+        <file>icons/box-minimalistic-svgrepo-com.svg</file>
+        <file>icons/cancel-svgrepo-com.svg</file>
+        <file>icons/contact-24hr-svgrepo-com.svg</file>
+        <file>icons/container.png</file>
+        <file>icons/container-port-svgrepo-com.svg</file>
+        <file>icons/container-svgrepo-com.svg</file>
+        <file>icons/delete-svgrepo-com (1).svg</file>
+        <file>icons/delete-svgrepo-com.svg</file>
+        <file>icons/delivery-truck-truck-svgrepo-com.svg</file>
+        <file>icons/down-alt-svgrepo-com.svg</file>
+        <file>icons/home-mobile-ui-svgrepo-com.svg</file>
+        <file>icons/icons8-delete.svg</file>
+        <file>icons/icons8-delete-50.svg</file>
+        <file>icons/knotted-sack-icon.svg</file>
+        <file>icons/product-management-svgrepo-com.svg</file>
+        <file>icons/product-service-campaign-svgrepo-com.svg</file>
+        <file>icons/product-weight-weight-of-product-product-net-weight-svgrepo-com.svg</file>
+        <file>icons/setting-svgrepo-com.svg</file>
+        <file>icons/tank-train-svgrepo-com (1).svg</file>
+        <file>icons/toilet-paper-3-svgrepo-com.svg</file>
+        <file>icons/truck-svgrepo-com (1).svg</file>
+        <file>icons/undo-svgrepo-com.svg</file>
+        <file>icons/up-arrow-svgrepo-com.svg</file>
+        <file>icons/user-person-profile-check-svgrepo-com.svg</file>
+        <file>icons/warehouse-storage-unit-storehouse-svgrepo-com.svg</file>
+        <file>icons/worker-loading-boxes-svgrepo-com.svg</file>
+        <file>icons/file-svgrepo-com.svg</file>
+        <file>icons/geometry_4_da738ef8c5.png</file>
+        <file>icons/search-svgrepo-com.svg</file>
+        <file>icons/call-centre-headphones-support-svgrepo-com.svg</file>
+        <file>icons/call-out-svgrepo-com.svg</file>
+        <file>icons/login-svgrepo-com.svg</file>
+        <file>icons/user-add-svgrepo-com.svg</file>
+        <file>icons/icons8-forgot-password-50.png</file>
+        <file>icons/icons8-registration-50.png</file>
+        <file>icons/icons8-login-50.png</file>
+        <file>icons/WhatsApp Image 2025-07-15 at 13.02.34.svg</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,11 @@
+{
+    "warehouses": [
+        {
+            "height": 6,
+            "length": 20,
+            "name": "Small Warehouse",
+            "weight": 50000,
+            "width": 10
+        }
+    ]
+}

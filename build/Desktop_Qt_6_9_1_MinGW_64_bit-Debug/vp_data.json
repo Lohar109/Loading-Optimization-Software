@@ -1,0 +1,32 @@
+{
+    "vp": [
+        {
+            "height": 2,
+            "length": 13.720000267028809,
+            "name": "Flatbed VP (Standard)",
+            "weight": 25900,
+            "width": 3.049999952316284
+        },
+        {
+            "height": 2.5,
+            "length": 13,
+            "name": "Open Wagon",
+            "weight": 64000,
+            "width": 3
+        },
+        {
+            "height": 2.430000066757202,
+            "length": 12.300000190734863,
+            "name": "Covered Wagon (BCN)",
+            "weight": 63000,
+            "width": 2.75
+        },
+        {
+            "height": 2.5899999141693115,
+            "length": 13.720000267028809,
+            "name": "Container Flat Car",
+            "weight": 31000,
+            "width": 2.430000066757202
+        }
+    ]
+}

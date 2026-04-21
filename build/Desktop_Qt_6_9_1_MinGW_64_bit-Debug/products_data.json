@@ -1,0 +1,85 @@
+{
+    "products": [
+        {
+            "height": 30,
+            "length": 40,
+            "name": "Carton Box (Small)",
+            "quantity": 25,
+            "type": "Box",
+            "weight": 9,
+            "width": 30
+        },
+        {
+            "height": 40,
+            "length": 60,
+            "name": "Carton Box (Large)",
+            "quantity": 10,
+            "type": "Box",
+            "weight": 16,
+            "width": 40
+        },
+        {
+            "height": 15,
+            "length": 70,
+            "name": "Sack (Cement/Fertilizer)",
+            "quantity": 30,
+            "type": "Sacks",
+            "weight": 25,
+            "width": 45
+        },
+        {
+            "height": 20,
+            "length": 50,
+            "name": "Bag (Plastic/Woven)",
+            "quantity": 50,
+            "type": "Bag",
+            "weight": 2,
+            "width": 35
+        },
+        {
+            "height": 90,
+            "length": 60,
+            "name": "Drum/Barrel (200L)",
+            "quantity": 15,
+            "type": "Barrel",
+            "weight": 220,
+            "width": 60
+        },
+        {
+            "height": 20,
+            "length": 60,
+            "name": "Pipe (bundle)",
+            "quantity": 45,
+            "type": "Pipe",
+            "weight": 7,
+            "width": 20
+        },
+        {
+            "height": 1000,
+            "length": 1000,
+            "name": "vaibhav",
+            "quantity": 10,
+            "type": "Sacks",
+            "weight": 1000,
+            "width": 1000
+        },
+        {
+            "height": 20,
+            "length": 60,
+            "name": "bagxx",
+            "quantity": 60,
+            "type": "Bag",
+            "weight": 10,
+            "width": 50
+        },
+        {
+            "height": 20,
+            "length": 50,
+            "name": "abc",
+            "quantity": 60,
+            "type": "Sacks",
+            "weight": 3,
+            "width": 60
+        }
+    ]
+}
